@@ -26,7 +26,7 @@ const PhotoUpload = () => {
              
              
              //use the link here for
-             //  setDiseaseName("Bacterial Spot")
+             setDiseaseName("Bacterial Spot")
            }
 
         catch(err){
